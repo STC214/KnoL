@@ -1,0 +1,82 @@
+{
+  "topics": [
+    {
+      "name": "\u53ef\u63a7\u6838\u805a\u53d8",
+      "output": "topics/controlled_fusion.md",
+      "sources": [
+        {
+          "name": "DOE Fusion Energy",
+          "url": "https://www.energy.gov/fusion-energy",
+          "type": "html"
+        },
+        {
+          "name": "NIF Annual Report FY2025",
+          "url": "https://annual.llnl.gov/fy-2025/national-ignition-facility-2025",
+          "type": "html"
+        },
+        {
+          "name": "ITER",
+          "url": "https://www.iter.org/",
+          "type": "html"
+        },
+        {
+          "name": "PPPL News",
+          "url": "https://www.pppl.gov/news",
+          "type": "html"
+        }
+      ]
+    },
+    {
+      "name": "\u751f\u7269\u533b\u5b66",
+      "output": "topics/biomedicine.md",
+      "sources": [
+        {
+          "name": "FDA Novel Drug Approvals",
+          "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+          "type": "html"
+        },
+        {
+          "name": "FDA Biological Approvals",
+          "url": "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-approvals",
+          "type": "html"
+        },
+        {
+          "name": "NIH News Releases",
+          "url": "https://www.nih.gov/news-events/news-releases",
+          "type": "html"
+        },
+        {
+          "name": "arXiv Quantitative Biology",
+          "url": "https://rss.arxiv.org/rss/q-bio",
+          "type": "rss"
+        }
+      ]
+    },
+    {
+      "name": "\u4eba\u5de5\u667a\u80fd",
+      "output": "topics/artificial_intelligence.md",
+      "sources": [
+        {
+          "name": "Stanford AI Index",
+          "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+          "type": "html"
+        },
+        {
+          "name": "NIST CAISI",
+          "url": "https://www.nist.gov/caisi",
+          "type": "html"
+        },
+        {
+          "name": "NIST GenAI",
+          "url": "https://ai-challenges.nist.gov/genai",
+          "type": "html"
+        },
+        {
+          "name": "arXiv Artificial Intelligence",
+          "url": "https://rss.arxiv.org/rss/cs.AI",
+          "type": "rss"
+        }
+      ]
+    }
+  ]
+}
